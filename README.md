@@ -8,7 +8,6 @@ Welcome to my GitHub profile! I'm based in **Dhaka, Bangladesh**, and work throu
 
 - 🏢 **Company:** Minhajul Digital
 - 📍 **Location:** Dhaka, Bangladesh
-- 💼 **Portfolio:** [minhajuldigital.vercel.app](https://minhajuldigital.vercel.app)
 - 🎯 **Focus:** Website & app development, n8n AI automation, and e-commerce solutions for growing businesses
 - ✅ **Available for:** New website, app, e-commerce, and automation projects — feel free to reach out
 
@@ -55,10 +54,9 @@ Welcome to my GitHub profile! I'm based in **Dhaka, Bangladesh**, and work throu
 
 | Channel | Link |
 | --- | --- |
-| 💼 Portfolio | [minhajuldigital.vercel.app](https://minhajuldigital.vercel.app) |
 | 💬 WhatsApp | [Chat with me on WhatsApp](https://wa.me/8801873975979) |
 | 🔗 LinkedIn | [linkedin.com/in/minhajul-digital](https://www.linkedin.com/in/minhajul-digital) |
-| 🐙 GitHub | [github.com/minhajulpro](https://github.com/minhajulpro) |
+| 🐙 GitHub | [github.com/minhajuldigital](https://github.com/minhajuldigital) |
 | 📧 Email | [minhajul3213533@gmail.com](mailto:minhajul3213533@gmail.com) |
 | 📍 Location | Dhaka, Bangladesh |
 
