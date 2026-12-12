@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm MD Minhajul Islam 👋
 
-<!--
-**minhajulpro/minhajulpro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Website & App Developer | AI Automation (n8n) | E-commerce Solutions**
 
-Here are some ideas to get you started:
+I'm based in Dhaka, Bangladesh, and work through **Minhajul Digital**, helping businesses build their online presence and streamline their day-to-day workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I Do
+
+- 🌐 **Website & App Development** — Professional websites and web applications tailored to your business goals.
+- 🤖 **AI Automation with n8n** — Smart automated workflows that connect your tools and save time on repetitive tasks.
+- 🛒 **E-commerce Websites** — Online stores designed to showcase products and make buying simple for your customers.
+
+## Connect With Me
+
+- 💼 **Portfolio:** [minhajuldigital.vercel.app](https://minhajuldigital.vercel.app)
+- 🔗 **LinkedIn:** [linkedin.com/in/minhajul-digital](https://www.linkedin.com/in/minhajul-digital)
+- 💬 **WhatsApp:** [Chat with me on WhatsApp](https://wa.me/8801873975979)
+
+---
+
+📍 Dhaka, Bangladesh
